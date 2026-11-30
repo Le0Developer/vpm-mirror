@@ -1,0 +1,25 @@
+{
+    "author": {
+        "avatar_url": "",
+        "block_reason": "",
+        "created_at": "2023-05-07T14:06:30.000Z",
+        "github_id": 0,
+        "id": 18,
+        "is_admin": false,
+        "is_blocked": false,
+        "updated_at": "2023-05-07T14:06:30.000Z",
+        "username": "khalyomede"
+    },
+    "created_at": "2026-11-28T09:24:39.223Z",
+    "description": "Net HTTP Request/Response utilities.",
+    "documentation": "",
+    "id": 812,
+    "is_flatten": false,
+    "name": "khalyomede.web",
+    "nr_downloads": -1,
+    "stars": 0,
+    "updated_at": "2026-11-28T09:24:39.223Z",
+    "url": "https://github.com/khalyomede/web",
+    "user_id": 18,
+    "vcs": "git"
+}
