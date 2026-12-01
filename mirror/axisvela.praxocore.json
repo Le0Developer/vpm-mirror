@@ -1,0 +1,25 @@
+{
+    "author": {
+        "avatar_url": "",
+        "block_reason": "",
+        "created_at": "2026-12-01T05:18:14.521Z",
+        "github_id": 0,
+        "id": 2384,
+        "is_admin": false,
+        "is_blocked": false,
+        "updated_at": "2026-12-01T05:18:14.521Z",
+        "username": "hanhuiwen"
+    },
+    "created_at": "2026-12-01T05:18:44.660Z",
+    "description": "PRAXO-CORE (praxocore): embeddable MIT-licensed AI agent framework for V with tools, policy, checkpoints, and events",
+    "documentation": "",
+    "id": 813,
+    "is_flatten": false,
+    "name": "axisvela.praxocore",
+    "nr_downloads": -1,
+    "stars": 0,
+    "updated_at": "2026-12-01T05:18:44.660Z",
+    "url": "https://github.com/axisvela/praxo-core-v",
+    "user_id": 2384,
+    "vcs": "git"
+}

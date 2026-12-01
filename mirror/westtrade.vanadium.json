@@ -1,0 +1,25 @@
+{
+    "author": {
+        "avatar_url": "",
+        "block_reason": "",
+        "created_at": "2023-07-10T04:57:10.000Z",
+        "github_id": 0,
+        "id": 653,
+        "is_admin": false,
+        "is_blocked": false,
+        "updated_at": "2023-07-10T04:57:10.000Z",
+        "username": "westtrade"
+    },
+    "created_at": "2026-12-01T13:03:50.206Z",
+    "description": "Vanadium is implementation of Moleculer on vlang\r\n\r\n",
+    "documentation": "",
+    "id": 814,
+    "is_flatten": false,
+    "name": "westtrade.vanadium",
+    "nr_downloads": -1,
+    "stars": 0,
+    "updated_at": "2026-12-01T13:03:50.206Z",
+    "url": "https://github.com/westtrade/vanadium/tree/main",
+    "user_id": 653,
+    "vcs": "git"
+}
