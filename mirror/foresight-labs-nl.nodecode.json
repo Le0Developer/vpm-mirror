@@ -1,0 +1,25 @@
+{
+    "author": {
+        "avatar_url": "",
+        "block_reason": "",
+        "created_at": "2026-12-05T17:10:36.294Z",
+        "github_id": 0,
+        "id": 2395,
+        "is_admin": false,
+        "is_blocked": false,
+        "updated_at": "2026-12-05T17:10:36.294Z",
+        "username": "foresight-labs-nl"
+    },
+    "created_at": "2026-12-05T17:16:38.128Z",
+    "description": "Zero-dependency V SDK for the Nodecode inference API (Cyber v1, Decide v1, Image v1) and Streamable HTTP MCP endpoint. Supports OpenAI-compatible chat and SSE streaming, Anthropic Messages, images, balance, and JSON-RPC 2.0 MCP.",
+    "documentation": "",
+    "id": 816,
+    "is_flatten": false,
+    "name": "foresight-labs-nl.nodecode",
+    "nr_downloads": -1,
+    "stars": 0,
+    "updated_at": "2026-12-05T17:16:38.128Z",
+    "url": "https://github.com/foresight-labs-nl/nodecode-v",
+    "user_id": 2395,
+    "vcs": "git"
+}
