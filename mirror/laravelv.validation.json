@@ -1,0 +1,25 @@
+{
+    "author": {
+        "avatar_url": "",
+        "block_reason": "",
+        "created_at": "2024-01-14T18:59:36.000Z",
+        "github_id": 0,
+        "id": 1084,
+        "is_admin": false,
+        "is_blocked": false,
+        "updated_at": "2024-01-14T18:59:36.000Z",
+        "username": "metif12"
+    },
+    "created_at": "2026-12-10T20:56:46.162Z",
+    "description": "Laravel V validation engine: pipe rules, custom registry",
+    "documentation": "",
+    "id": 823,
+    "is_flatten": false,
+    "name": "laravelv.validation",
+    "nr_downloads": -1,
+    "stars": 0,
+    "updated_at": "2026-12-10T20:56:46.162Z",
+    "url": "https://github.com/laravelv/validation",
+    "user_id": 1084,
+    "vcs": "git"
+}
