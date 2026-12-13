@@ -1,0 +1,25 @@
+{
+    "author": {
+        "avatar_url": "",
+        "block_reason": "",
+        "created_at": "2026-12-12T14:07:00.959Z",
+        "github_id": 0,
+        "id": 2402,
+        "is_admin": false,
+        "is_blocked": false,
+        "updated_at": "2026-12-12T14:07:00.959Z",
+        "username": "nunsez"
+    },
+    "created_at": "2026-12-12T14:28:00.861Z",
+    "description": "A strict parser and loader for .env files",
+    "documentation": "",
+    "id": 832,
+    "is_flatten": false,
+    "name": "nunsez.dotenv",
+    "nr_downloads": -1,
+    "stars": 0,
+    "updated_at": "2026-12-12T14:28:00.861Z",
+    "url": "https://github.com/nunsez/dotenv",
+    "user_id": 2402,
+    "vcs": "git"
+}

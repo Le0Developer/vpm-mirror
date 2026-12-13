@@ -1,0 +1,25 @@
+{
+    "author": {
+        "avatar_url": "",
+        "block_reason": "",
+        "created_at": "2026-12-13T10:38:53.566Z",
+        "github_id": 0,
+        "id": 2404,
+        "is_admin": false,
+        "is_blocked": false,
+        "updated_at": "2026-12-13T10:38:53.566Z",
+        "username": "ck1387"
+    },
+    "created_at": "2026-12-13T10:39:48.568Z",
+    "description": "Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work. Zero-dependency V module for GPT Image 2.6 4K DPI & MiniMax H3 4-15s native-audio AI fruit video specs (https://luroa.ai/ai-fruit-video) and A2A/MCP JSON-RPC.",
+    "documentation": "",
+    "id": 836,
+    "is_flatten": false,
+    "name": "ck1387.luroa",
+    "nr_downloads": -1,
+    "stars": 0,
+    "updated_at": "2026-12-13T10:39:48.568Z",
+    "url": "https://github.com/ck1387/luroa-v",
+    "user_id": 2404,
+    "vcs": "git"
+}
