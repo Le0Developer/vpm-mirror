@@ -1,0 +1,25 @@
+{
+    "author": {
+        "avatar_url": "",
+        "block_reason": "",
+        "created_at": "2026-12-14T07:45:49.167Z",
+        "github_id": 0,
+        "id": 2408,
+        "is_admin": false,
+        "is_blocked": false,
+        "updated_at": "2026-12-14T07:45:49.167Z",
+        "username": "wumuzi918-del"
+    },
+    "created_at": "2026-12-14T07:47:07.063Z",
+    "description": "Deterministic V library for validating OCR-extracted payroll timesheets, overtime multipliers, and tax withholding tables in Excel/CSV pipelines.",
+    "documentation": "",
+    "id": 838,
+    "is_flatten": false,
+    "name": "wumuzi918-del.ocraudit",
+    "nr_downloads": -1,
+    "stars": 0,
+    "updated_at": "2026-12-14T07:47:07.063Z",
+    "url": "https://github.com/wumuzi918-del/ocr_payroll_reconciler",
+    "user_id": 2408,
+    "vcs": "git"
+}
