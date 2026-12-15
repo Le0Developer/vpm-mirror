@@ -1,0 +1,25 @@
+{
+    "author": {
+        "avatar_url": "",
+        "block_reason": "",
+        "created_at": "2026-12-15T01:48:59.862Z",
+        "github_id": 0,
+        "id": 2409,
+        "is_admin": false,
+        "is_blocked": false,
+        "updated_at": "2026-12-15T01:48:59.862Z",
+        "username": "nicolonic"
+    },
+    "created_at": "2026-12-15T01:50:42.965Z",
+    "description": "Official zero-dependency V SDK for the Autotouch AI REST API",
+    "documentation": "",
+    "id": 839,
+    "is_flatten": false,
+    "name": "Autotouch-AI.autotouch",
+    "nr_downloads": -1,
+    "stars": 0,
+    "updated_at": "2026-12-15T01:50:42.965Z",
+    "url": "https://github.com/Autotouch-AI/autotouch-v",
+    "user_id": 2409,
+    "vcs": "git"
+}
