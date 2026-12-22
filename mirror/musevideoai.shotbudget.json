@@ -1,0 +1,25 @@
+{
+    "author": {
+        "avatar_url": "",
+        "block_reason": "",
+        "created_at": "2026-12-22T02:04:57.304Z",
+        "github_id": 0,
+        "id": 2420,
+        "is_admin": false,
+        "is_blocked": false,
+        "updated_at": "2026-12-22T02:04:57.304Z",
+        "username": "musevideoai"
+    },
+    "created_at": "2026-12-22T02:06:00.972Z",
+    "description": "Split a prioritized video shot list into affordable and deferred takes. Calculate reserved credits, remaining balance and the shortfall for the next take.",
+    "documentation": "",
+    "id": 844,
+    "is_flatten": false,
+    "name": "musevideoai.shotbudget",
+    "nr_downloads": -1,
+    "stars": 0,
+    "updated_at": "2026-12-22T02:06:00.972Z",
+    "url": "https://github.com/musevideoai/shotbudget",
+    "user_id": 2420,
+    "vcs": "git"
+}
