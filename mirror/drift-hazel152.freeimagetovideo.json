@@ -1,0 +1,25 @@
+{
+    "author": {
+        "avatar_url": "",
+        "block_reason": "",
+        "created_at": "2026-12-26T02:37:19.563Z",
+        "github_id": 0,
+        "id": 2425,
+        "is_admin": false,
+        "is_blocked": false,
+        "updated_at": "2026-12-26T02:37:19.563Z",
+        "username": "drift-hazel152"
+    },
+    "created_at": "2026-12-26T02:38:19.575Z",
+    "description": "Free image to video AI with no daily cap: start with no sign-up, keep going on a free account. Zero-dependency V SDK for REST API and Remote MCP v0.3.0.",
+    "documentation": "",
+    "id": 847,
+    "is_flatten": false,
+    "name": "drift-hazel152.freeimagetovideo",
+    "nr_downloads": -1,
+    "stars": 0,
+    "updated_at": "2026-12-26T02:38:19.575Z",
+    "url": "https://github.com/drift-hazel152/freeimagetovideo-v",
+    "user_id": 2425,
+    "vcs": "git"
+}
