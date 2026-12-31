@@ -1,0 +1,25 @@
+{
+    "author": {
+        "avatar_url": "",
+        "block_reason": "",
+        "created_at": "2026-12-31T04:35:47.864Z",
+        "github_id": 0,
+        "id": 2434,
+        "is_admin": false,
+        "is_blocked": false,
+        "updated_at": "2026-12-31T04:35:47.864Z",
+        "username": "stankotorgm-creator"
+    },
+    "created_at": "2026-12-31T04:37:17.466Z",
+    "description": "Reference guide and workshop selection matrix for woodworking band saws",
+    "documentation": "",
+    "id": 855,
+    "is_flatten": false,
+    "name": "stankotorgm-creator.bandsaw",
+    "nr_downloads": -1,
+    "stars": 0,
+    "updated_at": "2026-12-31T04:37:17.466Z",
+    "url": "https://github.com/stankotorgm-creator/wood_bandsaw_guide",
+    "user_id": 2434,
+    "vcs": "git"
+}
